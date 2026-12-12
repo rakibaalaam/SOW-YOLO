@@ -1,0 +1,9 @@
+# The notebooks install their own dependencies on Colab; this file is for running sow/ and examples/ locally.
+ultralytics==8.4.210
+torch>=2.1
+numpy
+scipy
+opencv-python
+pandas
+matplotlib
+pycocotools

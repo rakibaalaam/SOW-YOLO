@@ -1,0 +1,4 @@
+Model,person,bicycle,car,motorcycle,bus,truck,traffic_light,stop_sign
+YOLO26-s (letterbox),22.8,4.8,47.7,4.7,28.4,25.4,33.3,20.3
+SOW-YOLO26-s (ours),24.2,9.7,59.3,12.7,37.4,33.5,32.4,48.6
+YOLO26-s + density warp,23.1,6.0,59.5,14.5,29.8,33.2,32.6,48.7

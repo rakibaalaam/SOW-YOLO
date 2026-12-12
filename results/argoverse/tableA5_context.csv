@@ -1,0 +1,7 @@
+Method,Detector,Input scale,Uniform AP,Warped AP,Gain (AP),Gain (%)
+"FOVEA, KDE (S_I) [ICCV 2021, Tab. 1]",Faster R-CNN R50-FPN,0.5x (960x600),24.2,28.0,3.8,16
+"LZU, fixed [CVPR 2023, Tab. 1]",RetinaNet R50-FPN,0.25x,10.5,12.4,1.9,18
+"LZU, fixed [CVPR 2023, Tab. 1]",RetinaNet R50-FPN,0.5x,22.6,25.2,2.6,12
+"Two-plane prior [CVPR 2023, Tab. 1]",Faster R-CNN R50-FPN,0.5x,24.2,30.8,6.6,27
+Density warp (our re-impl.),YOLO26-s,0.33x (640x416),23.4,30.9,7.5,32
+SOW (ours),YOLO26-s,0.33x (640x416),23.4,32.2,8.8,38

@@ -1,0 +1,4 @@
+Model,Network (ms),Input FP32 (ms),Input FP16 (ms),Frame to output (ms),Frames/s,"AP, stored inputs","AP, GPU FP16 + JPEG","AP, GPU FP16, no JPEG"
+YOLO26-s (letterbox),3.86,0.8,0.72,4.56,219,23.68,23.67,24.32
+YOLO26-s + density warp,3.87,2.47,0.64,4.56,219,-,-,-
+SOW-YOLO26-s (ours),3.86,2.5,0.63,4.57,219,33.2,33.17,33.21

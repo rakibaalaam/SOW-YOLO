@@ -1,0 +1,6 @@
+Comparison,Delta AP,95% CI,p (one-sided),drives with a gain
+SOW vs host (all seeds),8.82,"[+5.80, +11.58]",0.001,24/24
+SOW vs host (seed 0),9.52,"[+6.09, +12.64]",0.001,23/24
+SOW vs density warp (all seeds),1.33,"[+0.13, +2.85]",0.017,15/24
+SOW vs density warp (seed 0),2.08,"[+0.57, +4.36]",0.006,14/24
+density warp vs host (all seeds),7.49,"[+4.53, +10.18]",0.001,24/24

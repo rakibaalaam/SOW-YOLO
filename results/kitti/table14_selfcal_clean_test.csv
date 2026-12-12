@@ -1,0 +1,3 @@
+Inference,mAP50-95,mAP50,Network passes per image
+"SOW, fixed warp",0.401272841290726,0.6522928973038992,1.0
+SOW + self-calibrated horizon,0.4026276326039806,0.6549691160519918,1.039787798408488

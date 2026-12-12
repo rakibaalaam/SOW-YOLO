@@ -1,0 +1,17 @@
+# datasets and training outputs are not part of the repository
+data/
+datasets/
+runs/
+*.pt
+*.onnx
+*.engine
+*.zip
+*.tar
+# local demo outputs
+sow_demo_*.jpg
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/

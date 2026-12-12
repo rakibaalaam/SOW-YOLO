@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "SOW-YOLO: Scale-Optimal Image Warping for Real-Time Detection"
+type: software
+license: AGPL-3.0-only
+authors:
+  - family-names: Alam
+    given-names: Rakibul
+    affiliation: "Faculty of Information Science and Technology, Multimedia University, Malaysia"
+  - family-names: Sayeed
+    given-names: Md. Shohel
+    affiliation: "Centre for Intelligent Cloud Computing, Multimedia University, Malaysia"
+  - family-names: Abdul Razak
+    given-names: Siti Fatimah Binti
+    affiliation: "Centre for Intelligent Cloud Computing, Multimedia University, Malaysia"
+preferred-citation:
+  type: article
+  title: "Scale-Optimal Image Warping for Real-Time Detection of Road Users with YOLO"
+  authors:
+    - family-names: Alam
+      given-names: Rakibul
+    - family-names: Sayeed
+      given-names: Md. Shohel
+    - family-names: Abdul Razak
+      given-names: Siti Fatimah Binti
+  journal: "Artificial Intelligence and Applications"
+  status: submitted
+  year: 2026
